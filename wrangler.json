@@ -1,0 +1,23 @@
+{
+   "$schema": "node_modules/wrangler/config-schema.json",
+   "name": "bknd-rr-cf-deploy",
+   "compatibility_date": "2025-04-04",
+   "compatibility_flags": ["nodejs_compat"],
+   "main": "./app/worker.ts",
+   "vars": {
+      "SECRET": "change-me"
+   },
+   "d1_databases": [
+      {
+         "binding": "DB",
+         "database_name": "bknd-rr-cf-deploy",
+         "database_id": "de46ce0e-ceaa-4f40-90b4-230e16c1d894"
+      }
+   ],
+   "r2_buckets": [
+      {
+         "binding": "BUCKET",
+         "bucket_name": "bknd-rr-cf-deploy"
+      }
+   ]
+}
